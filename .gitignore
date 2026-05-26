@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS metadata
+.DS_Store
+
+# Large model file (do not track in regular git)
+model_kucing_anjing.h5
+
+# Dataset folders (too large for regular source repository)
+training_set/
+test_set/
